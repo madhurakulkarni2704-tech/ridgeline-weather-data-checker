@@ -1,0 +1,4 @@
+pandas>=2.0
+numpy>=1.24
+# only needed to rebuild report.pdf (tools/make_report.py), not to run checker.py:
+reportlab>=4.0

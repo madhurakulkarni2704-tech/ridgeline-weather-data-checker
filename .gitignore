@@ -1,0 +1,18 @@
+# --- private data pack: NEVER commit (assignment rule) ---
+ridgeline*
+*.zip
+data/
+gps/
+*.nmea
+stations.csv
+maintenance_log.md
+synthetic_pack/
+
+# --- Python / editor noise ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.idea/
